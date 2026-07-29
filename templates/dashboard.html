@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Welcome {{username}}</h1>
+
+<p>You are logged in successfully.</p>
+<h3>Security Features</h3>
+<ul>
+    <li>✔ Password Hashing using Bcrypt</li>
+    <li>✔ Session Management</li>
+    <li>✔ SQL Injection Protection</li>
+    <li>✔ Input Validation</li>
+</ul>
+<a href="/logout">
+<button>Logout</button>
+</a>
+
+</div>
+
+</body>
+</html>
